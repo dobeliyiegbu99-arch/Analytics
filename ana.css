@@ -1,0 +1,56 @@
+body{
+    margin: 0px;
+    padding: 25px;
+    background-color: rgb(36, 37, 46);
+    color: white;
+}
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+}
+
+.small{
+    color: rgba(255, 255, 255, 0.678);
+    font-size: 11px;
+}
+
+.container{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.col{
+    margin-bottom: 10px;
+    /* border-top: 1px solid red; */
+
+}
+
+.card{
+    border-radius: 1px !important;
+    background-color: rgb(63, 65, 80);
+    color: white;
+    /* border-top: 1px solid red; */
+}
+
+.dp{
+    display: flex;
+    justify-content: space-between;
+}
+
+.fa-twitter{
+    color: rgb(70, 70, 253);
+}
+
+.fa-facebook{
+    color: rgb(70, 70, 253);
+}
+
+.fa-instagram{
+    color: rgb(253, 168, 70);
+}
+
+.fa-github{
+    color: rgb(255, 52, 52);
+}
